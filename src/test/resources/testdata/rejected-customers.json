@@ -1,0 +1,5 @@
+[
+  {"customer": {"firstName": "", "lastName": "Shopper", "postalCode": "50450"}, "error": "Error: First Name is required"},
+  {"customer": {"firstName": "Test", "lastName": "", "postalCode": "50450"}, "error": "Error: Last Name is required"},
+  {"customer": {"firstName": "Test", "lastName": "Shopper", "postalCode": ""}, "error": "Error: Postal Code is required"}
+]
